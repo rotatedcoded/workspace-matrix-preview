@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HyprSpace Matrix Overlay</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Translucent Dark Glass Backdrop -->
+  <div id="wallpaper-bg" class="wallpaper-bg blur-active"></div>
+
+  <!-- Central Workspace Matrix Overlay ONLY -->
+  <main id="overlay-container" class="overlay-container visible">
+    <div class="matrix-wrapper">
+      <!-- Matrix Header & Search Bar -->
+      <div class="matrix-header">
+        <div class="matrix-title-group">
+          <div class="matrix-title">Workspace Overview</div>
+          <div class="matrix-subtitle" id="active-ws-info">Workspace Active</div>
+        </div>
+        
+        <div class="search-input-box">
+          <i data-lucide="search" style="width: 14px; height: 14px; color: var(--text-muted);"></i>
+          <input type="text" id="search-input" placeholder="Search windows or workspaces..." autocomplete="off">
+        </div>
+      </div>
+
+      <!-- 3x3 Workspace Grid -->
+      <div class="grid-3x3" id="workspace-grid">
+        <!-- Real Desktop Workspaces 1..9 rendered here -->
+      </div>
+    </div>
+  </main>
+
+  <!-- Main Desktop Integration JS Engine -->
+  <script src="app.js"></script>
+</body>
+</html>
